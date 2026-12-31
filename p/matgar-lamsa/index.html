@@ -1,0 +1,53 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>متجر لمسة</title>
+<style>
+:root{--a:#8a4b12;--s:#f7f0e6;--bg:#fdfcfa;--ink:#1a1510;--mut:#6f6459;--line:#eae2d6;--r:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,"Segoe UI",Tahoma,sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:960px;margin-inline:auto;padding-inline:18px}
+.top{display:flex;align-items:center;justify-content:space-between;padding-block:14px;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;font-size:17px}
+.top span{font-size:13px;color:var(--mut)}
+.hero{padding-block:40px 30px;background:var(--s)}
+.eye{font-size:12px;font-weight:800;color:var(--a);margin-bottom:10px}
+h1{font-size:38px;line-height:1.15;font-weight:800;letter-spacing:-.5px}
+.lead{font-size:16px;color:var(--mut);margin-top:10px;max-width:36ch}
+.sec{padding-block:32px}
+h2{font-size:21px;font-weight:800;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.chips a{font-size:13px;font-weight:700;color:var(--a);background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.p{display:flex;flex-direction:column;gap:8px;padding:10px;background:#fff;border:1px solid var(--line);border-radius:var(--r)}
+.p .th{height:104px;border-radius:9px;background:var(--s);display:grid;place-items:center}
+.p .th svg{width:44px;height:44px;stroke:var(--a);fill:none;stroke-width:1.6}
+.p b{font-size:15px;font-weight:700;line-height:1.4}
+.p .pr{font-size:18px;font-weight:800;color:var(--a);display:flex;align-items:baseline;gap:4px}
+.p .pr i{font-style:normal;font-size:12px;font-weight:700;color:var(--mut)}
+.p .btn{margin-top:auto;display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;background:var(--a);color:#fff;font-weight:800;font-size:14px}
+.info{padding:16px 18px;border:1px solid var(--line);border-radius:var(--r);background:#fff;font-size:15px;color:var(--mut);line-height:1.9}
+.info b{color:var(--ink)}
+footer{padding:30px 18px 100px;text-align:center;color:var(--mut);font-size:13px}
+.bar{position:fixed;inset-inline:0;bottom:0;display:flex;gap:10px;padding:10px 18px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line)}
+.bar a{flex:1;display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:12px;font-weight:800;font-size:15px;background:var(--a);color:#fff}
+.bar a.alt{background:#fff;color:var(--a);border:1px solid var(--a)}
+</style></head><body>
+<div class="top"><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;width:100%"><span class="brand">متجر لمسة</span><span>وسط البلد، القاهرة</span></div></div>
+<div class="hero"><div class="wrap">
+<p class="eye">متجر · أدوات منزلية</p>
+<h1>متجر لمسة</h1>
+<p class="lead">أدوات مطبخ وديكور ومفروشات، معروضة في المحل وسط البلد.</p>
+</div></div>
+<div class="wrap sec">
+<div class="chips"><a href="#p1">مطبخ</a><a href="#p1">ديكور</a><a href="#p1">مفروشات</a></div>
+<h2>المنتجات</h2>
+<div class="grid" id="p1">
+<div class="p"><div class="th"><svg viewBox="0 0 24 24"><path d="M5 9h14l-1.4 10H6.4L5 9Z"/><path d="M9 9V7a3 3 0 0 1 6 0v2"/></svg></div><b>طقم حلل ستانلس 5 قطع</b><div class="pr">850<i>جنيه</i></div><a class="btn" href="https://wa.me/201012345678?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%B7%D9%82%D9%85%20%D8%AD%D9%84%D9%84">اطلب</a></div>
+<div class="p"><div class="th"><svg viewBox="0 0 24 24"><path d="M4 6h16v4H4z"/><path d="M6 10v8h12v-8"/></svg></div><b>سجادة صلاة مطرزة</b><div class="pr">220<i>جنيه</i></div><a class="btn" href="https://wa.me/201012345678?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%B3%D8%AC%D8%A7%D8%AF%D8%A9">اطلب</a></div>
+<div class="p"><div class="th"><svg viewBox="0 0 24 24"><path d="M7 4h10v6a5 5 0 0 1-10 0V4Z"/><path d="M12 15v5"/></svg></div><b>خلاط كهربائي 500 وات</b><div class="pr">640<i>جنيه</i></div><a class="btn" href="https://wa.me/201012345678?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%AE%D9%84%D8%A7%D8%B7">اطلب</a></div>
+<div class="p"><div class="th"><svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg></div><b>طقم أكواب زجاج 6 قطع</b><div class="pr">180<i>جنيه</i></div><a class="btn" href="https://wa.me/201012345678?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%A3%D9%83%D9%88%D8%A7%D8%A8">اطلب</a></div>
+</div></div>
+<div class="wrap sec"><h2>المكان والمواعيد</h2>
+<div class="info"><b>15 شارع طلعت حرب، وسط البلد، القاهرة</b><br>من 10 الصبح لـ 10 بالليل</div></div>
+<footer>متجر لمسة — 15 شارع طلعت حرب، وسط البلد، القاهرة</footer>
+<nav class="bar"><a href="https://wa.me/201012345678">اطلب واتساب</a><a class="alt" href="tel:01012345678">اتصل</a></nav>
+</body></html>
